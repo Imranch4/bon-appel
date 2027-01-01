@@ -1,0 +1,5 @@
+# Seulement pour refaire la vidéo : python src/creer_video.py
+imageio-ffmpeg==0.8.2
+numpy
+pillow==13.0.0
+piper-tts==1.9.2

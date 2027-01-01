@@ -11,6 +11,8 @@ TAILLE_MAX_MO = 5
 EMAIL = re.compile(r"[\w.+-]+@([\w-]+(?:\.[\w-]+)*\.[a-z]{2,})", re.IGNORECASE)
 # Seul domaine permis dans les fichiers publiés : il sert aux exemples inventés.
 DOMAINE_EXEMPLE = "exemple.fr"
+# Lus comme du texte, leurs octets forment parfois un faux e-mail par hasard. Leur contenu se contrôle en les regardant.
+COMPRESSES = {".png", ".mp4"}
 
 
 def est_ignore(chemin: str) -> bool:
@@ -65,6 +67,8 @@ def test_aucun_email_publie():
             with np.load(fichier, allow_pickle=False) as modele:
                 texte = "\n".join(str(mot) for cle in modele.files if modele[cle].dtype.kind == "U" for mot in modele[cle])
             assert "@" not in texte and max(map(len, texte.split("\n"))) <= 5, "Le modèle contient plus que des morceaux de mots"
+        elif fichier.suffix in COMPRESSES:
+            continue
         else:
             texte = fichier.read_text(encoding="utf-8", errors="ignore")
         if any(domaine.lower() != DOMAINE_EXEMPLE for domaine in EMAIL.findall(texte)):

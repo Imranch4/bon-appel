@@ -61,7 +61,7 @@ La seconde n'a donc pas pu être vérifiée par une mesure, seulement par la lec
 
 **Vitesse :** 1,51 seconde par annonce en général, sur la Tesla T4. Cette mesure servira à comparer le grand modèle au petit.
 
-Programme : [src/ranger_etiquettes.py](../src/ranger_etiquettes.py). Résultats : [07_etiquettes.json](resultats/07_etiquettes.json).
+Programme : [src/ranger_etiquettes.py](../src/ranger_etiquettes.py). Résultats : [07_etiquettes.json](resultats/07_etiquettes.json). Les 2 500 numéros d'annonces, avec leur catégorie après correction, sont dans [07_etiquettes_entrainement.csv](resultats/07_etiquettes_entrainement.csv).
 
 ## Confidentialité
 
