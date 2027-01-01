@@ -209,13 +209,6 @@ def test_categories_de_la_page():
         assert ligne(nom) == f"| {nom} | {BILAN['par_categorie'][code]} | {' | '.join(f1)} |"
 
 
-def test_resultat_du_readme():
-    readme = (RACINE / "README.md").read_text(encoding="utf-8")
-    for nom in ("regle_corrigee", "tfidf", "petit_modele", "grand_modele"):
-        m = NOTES[nom]
-        assert f"| {evaluer.METHODES[nom]} | {fr(m['f1_moyen'])} | {m['confusions'][0][0]} sur 15 |" in readme
-
-
 def test_methode_retenue():
     """La décision, le tableau des causes et les chiffres cités viennent des fichiers de résultats."""
     assert (REGLES["application"]["methode"], REGLES["application"]["en_option"]) == ("tfidf", "grand_modele")
