@@ -1,0 +1,15 @@
+# Tout est refusé, sauf la liste qui suit : un fichier oublié ne peut pas entrer dans l'image.
+*
+!requirements-application.txt
+!.streamlit/config.toml
+!config/regles.toml
+!app/page.py
+!app/modele_tfidf.npz
+!src/affichage.py
+!src/boamp.py
+!src/contenu.py
+!src/journee.py
+!src/liste.py
+!src/regles.py
+!src/service.py
+!src/trieur.py

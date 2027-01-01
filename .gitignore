@@ -1,0 +1,56 @@
+# ---------- Secrets : ne vont JAMAIS sur GitHub ----------
+.env
+.env.*
+# Le modèle sans valeur secrète, lui, est publié.
+!.env.example
+.streamlit/secrets.toml
+
+# ---------- Terraform : son fichier d'état peut contenir des secrets ----------
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+
+# ---------- Données : trop lourdes, et elles contiennent des noms et des e-mails ----------
+# Seul le mode d'emploi du dossier est publié.
+data/*
+!data/README.md
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.zip
+
+# ---------- Modèles entraînés et essais MLflow ----------
+mlruns/
+mlartifacts/
+mlflow.db
+modeles/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.onnx.data
+*.pkl
+*.joblib
+
+# ---------- Python ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---------- Système et éditeur ----------
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store

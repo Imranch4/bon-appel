@@ -1,0 +1,104 @@
+{
+  "annonces": 300,
+  "jures": [
+    "opus",
+    "sonnet",
+    "haiku"
+  ],
+  "decisions": {
+    "unanimité": 280,
+    "majorité": 20
+  },
+  "kappa_par_paire": {
+    "opus et sonnet": [
+      0.969,
+      0.945,
+      0.991
+    ],
+    "opus et haiku": [
+      0.92,
+      0.88,
+      0.952
+    ],
+    "sonnet et haiku": [
+      0.933,
+      0.896,
+      0.964
+    ]
+  },
+  "kappa_moyen": 0.941,
+  "doutes": {
+    "opus": 58,
+    "sonnet": 89,
+    "haiku": 88
+  },
+  "accord_de_chaque_jure_avec_la_decision": {
+    "opus": 295,
+    "sonnet": 298,
+    "haiku": 287
+  },
+  "par_categorie_et_origine": {
+    "data_ia": {
+      "proches_data_ia": 10,
+      "proches_cybersecurite": 0,
+      "autres_de_l_entree": 5,
+      "hors_entree": 0
+    },
+    "logiciel": {
+      "proches_data_ia": 20,
+      "proches_cybersecurite": 9,
+      "autres_de_l_entree": 66,
+      "hors_entree": 0
+    },
+    "infrastructure": {
+      "proches_data_ia": 8,
+      "proches_cybersecurite": 17,
+      "autres_de_l_entree": 17,
+      "hors_entree": 0
+    },
+    "cybersecurite": {
+      "proches_data_ia": 2,
+      "proches_cybersecurite": 17,
+      "autres_de_l_entree": 2,
+      "hors_entree": 0
+    },
+    "conseil": {
+      "proches_data_ia": 8,
+      "proches_cybersecurite": 5,
+      "autres_de_l_entree": 9,
+      "hors_entree": 0
+    },
+    "hors_sujet": {
+      "proches_data_ia": 7,
+      "proches_cybersecurite": 2,
+      "autres_de_l_entree": 36,
+      "hors_entree": 60
+    }
+  },
+  "confusions": {
+    "conseil et cybersecurite": 8,
+    "conseil et data_ia": 2,
+    "conseil et hors_sujet": 2,
+    "conseil et infrastructure": 2,
+    "conseil et logiciel": 0,
+    "cybersecurite et data_ia": 0,
+    "cybersecurite et hors_sujet": 0,
+    "cybersecurite et infrastructure": 2,
+    "cybersecurite et logiciel": 2,
+    "data_ia et hors_sujet": 4,
+    "data_ia et infrastructure": 0,
+    "data_ia et logiciel": 6,
+    "hors_sujet et infrastructure": 2,
+    "hors_sujet et logiciel": 6,
+    "infrastructure et logiciel": 4
+  },
+  "empreinte_des_reponses": "7037ea54174d92ed4fc2fb08c775dbbd070ca0ae50e9814ab8a43bc7212ebe27",
+  "acheteurs": {
+    "codes_assez_precis": 212,
+    "meme_categorie": 150,
+    "kappa_categorie": 0.593,
+    "codes_pour_informatique_ou_non": 240,
+    "meme_reponse_informatique": 210,
+    "kappa_informatique": 0.698
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "seuil_a_verifier": 0.72,
+  "validation_croisee": {
+    "annonces": 2100,
+    "niveaux": {
+      "haute": {
+        "annonces": 959,
+        "part_des_annonces": 0.451,
+        "reponses_justes": 0.968
+      },
+      "moyenne": {
+        "annonces": 742,
+        "part_des_annonces": 0.352,
+        "reponses_justes": 0.761
+      },
+      "basse": {
+        "annonces": 399,
+        "part_des_annonces": 0.197,
+        "reponses_justes": 0.427
+      }
+    },
+    "marches_caches_a_tort": 119,
+    "dont_montres_a_verifier": 108,
+    "part_des_annonces_a_verifier": 0.116,
+    "a_verifier_vraiment_informatiques": 0.507
+  },
+  "petit_lot": {
+    "annonces": 130,
+    "niveaux": {
+      "haute": {
+        "annonces": 65,
+        "part_des_annonces": 0.463,
+        "reponses_justes": 0.943
+      },
+      "moyenne": {
+        "annonces": 49,
+        "part_des_annonces": 0.377,
+        "reponses_justes": 0.684
+      },
+      "basse": {
+        "annonces": 16,
+        "part_des_annonces": 0.161,
+        "reponses_justes": 0.434
+      }
+    },
+    "marches_caches_a_tort": 3,
+    "dont_montres_a_verifier": 2,
+    "part_des_annonces_a_verifier": 0.07,
+    "a_verifier_vraiment_informatiques": 0.02
+  },
+  "test": {
+    "annonces": 240,
+    "niveaux": {
+      "haute": {
+        "annonces": 124,
+        "part_des_annonces": 0.472,
+        "reponses_justes": 0.895
+      },
+      "moyenne": {
+        "annonces": 80,
+        "part_des_annonces": 0.351,
+        "reponses_justes": 0.691
+      },
+      "basse": {
+        "annonces": 36,
+        "part_des_annonces": 0.177,
+        "reponses_justes": 0.376
+      }
+    },
+    "marches_caches_a_tort": 6,
+    "dont_montres_a_verifier": 5,
+    "part_des_annonces_a_verifier": 0.109,
+    "a_verifier_vraiment_informatiques": 0.307
+  }
+}

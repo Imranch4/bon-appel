@@ -1,0 +1,163 @@
+# Règles du projet, fixées le 30 décembre 2026, avant de créer les modèles.
+# Les programmes lisent ces valeurs ici. Tout changement est noté en bas de
+# docs/03_cahier_des_charges.md, avec sa raison.
+
+[periodes]  # le premier jour est compris, le dernier ne l'est pas
+entrainement = [2024-01-01, 2026-01-01]
+petit_lot = [2026-01-01, 2026-07-01]
+test = [2026-07-01, 2026-12-01]
+
+[entree]  # une annonce entre si elle a un de ces mots-clés officiels OU un de ces codes CPV
+descripteurs = [
+    "Informatique (prestations de services)",
+    "Informatique (matériel)",
+    "Informatique (maintenance serveurs et réseaux)",
+    "Informatique (assistance)",
+    "Logiciel",
+    "Progiciel",
+    "Site internet",
+]
+cpv = ["72", "48"]
+
+[tirage.test]  # 300 annonces
+proches_data_ia = 55
+proches_cybersecurite = 50
+autres_de_l_entree = 135
+hors_entree = 60
+
+[tirage.petit_lot]  # 150 annonces
+proches_data_ia = 25
+proches_cybersecurite = 20
+autres_de_l_entree = 85
+hors_entree = 20
+
+[tirage.entrainement]  # 2 500 annonces, étiquetées par le grand modèle
+proches_data_ia = 350
+proches_cybersecurite = 300
+autres_de_l_entree = 1450
+hors_entree = 400
+
+[guide]  # rempli quand le guide est figé ; le lot de test reste fermé tant que c'est vide
+fige_le = 2026-12-30
+empreinte = "4252592d30c2fd99ef7431424810eabbfcec8d50bf57f9a6639def2846b9810c"
+
+[accord]
+annonces_en_double = 100
+petit_lot_etiquete_par = "modele"  # un modèle d'IA, sans relecture humaine
+kappa_vise = 0.70
+kappa_minimum = 0.60
+accord_minimum_du_grand_modele = 0.80  # avec les étiquettes du petit lot
+
+[jury]  # trois IA étiquettent le test, chacune de son côté ; la majorité décide
+jures = ["opus", "sonnet", "haiku"]  # sans majorité, la réponse du premier est gardée
+kappa_minimum = 0.60  # accord moyen entre jurés ; en dessous, le test n'est pas utilisable
+
+[grand_modele]  # d'une autre famille que le jury ; licence Apache 2.0
+nom = "Mistral Small 3.2"
+depot = "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF"  # version compressée du modèle de Mistral AI
+version = "b750ec2299225e492f1bd27cab88a0a595fa848f"
+fichier = "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_S.gguf"
+longueur_max = 3000  # caractères lus dans la description
+
+[grand_modele.en_ligne]  # le même modèle chez OVHcloud, dans l'Union européenne ; demande une clé payante
+adresse = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions"
+modele = "Mistral-Small-3.2-24B-Instruct-2506"
+# Règle écrite avant la première réponse, à respecter avant de l'activer : sur le petit lot, part des réponses identiques à celles obtenues sur Colab.
+memes_reponses_minimum = 0.95
+
+[petit_modele]  # choisi sur les annonces d'entraînement ; le petit lot sert seulement de contrôle
+parties = 3  # validation croisée : les mêmes parties pour TF-IDF et pour les petits modèles
+longueur_max = 512  # morceaux de mots lus par le modèle, titre compris
+passages = 5  # nombre de fois où le modèle relit les annonces d'entraînement
+lot = 16  # annonces lues avant chaque correction du modèle
+vitesses = [2e-5, 5e-5]  # taille des corrections
+perte_acceptee = 0.02  # le modèle le plus léger gagne s'il est à moins de 0,02 du meilleur F1 moyen
+accord_minimum_compresse = 0.98  # part des réponses que la version compressée ne doit pas changer
+
+[[petit_modele.candidats]]  # du plus léger au plus lourd ; tous français, licence MIT
+nom = "DistilCamemBERT"
+depot = "cmarkea/distilcamembert-base"
+version = "82fb7671777bb680416031dcced25c7bfa6e859b"
+# Même découpage en morceaux de mots que CamemBERT (fichier identique), qui le publie dans un format plus récent.
+decoupage = "almanach/camembert-base"
+version_decoupage = "a75967561c78f2aa81cc41045378d3b4ee25af9e"
+
+[[petit_modele.candidats]]
+nom = "CamemBERTv2"
+depot = "almanach/camembertv2-base"
+version = "42096e44334c6d256ef099c5d8936f9e272a938f"
+
+[[petit_modele.candidats]]
+nom = "CamemBERTav2"
+depot = "almanach/camembertav2-base"
+version = "06970974a61a41233b4614d24de35e96b11e2f99"
+
+[jugement]
+confiance = 0.95
+marge_aussi_bien = 0.10
+cas_minimum_par_categorie = 15
+
+[objectifs]
+f1_moyen = 0.70
+rappel_data_ia = 0.80
+precision_de_la_liste = 0.80
+secondes_par_annonce = 1.0
+fois_moins_cher_que_le_grand_modele = 5
+fois_plus_rapide_que_le_grand_modele = 5
+
+[evaluation]  # fixé avant d'ouvrir le test, qui ne sert qu'une fois
+comparaisons = [  # « A moins B » ; la première décide entre le petit modèle et TF-IDF
+    ["petit_modele", "tfidf"],
+    ["petit_modele", "grand_modele"],
+    ["tfidf", "grand_modele"],
+    ["petit_modele", "regle_corrigee"],
+    ["tfidf", "regle_corrigee"],
+]
+
+[evaluation.empreintes]  # un code par méthode ; si une méthode change, l'évaluation s'arrête
+regle_premiere = "8f4d6c84da5e4cddff1c95c166b4f5f267eb299b96e161bc1fd004932eedb097"
+regle_corrigee = "6884b7ff2c057d9c935f16bfc3db8c4af5c9c830b115759e393fd03fb70f3d59"
+tfidf = "0e8e88f75efe22a926b25026297ef3b8843fe33e802a45b8debdb4166a55526c"
+petit_modele = "340d2a7059563ca6e7cc9bcd053368ed415bd8dd5db0a78f8348bda39a0127f3"
+
+[prix]  # en dollars, sans taxe, relevés le 31 décembre 2026
+# Azure Container Apps, région France Centre, à la seconde : https://prices.azure.com/api/retail/prices
+processeur = 0.000024
+go_de_memoire = 0.000003
+carte_graphique = 0.000091  # Tesla T4, en plus du processeur et de la mémoire
+processeurs_loues = 1  # hypothèse, la même pour toutes les méthodes : elle avantage le grand modèle
+go_loues = 2
+# Mistral AI ne vend plus Mistral Small 3.2 par API depuis le 31 juillet 2026. Le prix est celui de Mistral Small 4,
+# son remplaçant, pour un million de morceaux de mots lus : https://docs.mistral.ai/inference/pricing
+api_million_de_morceaux_lus = 0.15
+
+[application]  # décidé après le test et la lecture des erreurs
+methode = "tfidf"  # gratuite, sans compte ni carte graphique
+en_option = "grand_modele"  # la meilleure au test, si une clé payante est ajoutée
+# Une annonce « hors sujet » peu sûre est montrée « à vérifier ». Le seuil est le plus petit qui montre au moins cette
+# part des marchés informatiques cachés à tort. Il est choisi sur les annonces d'entraînement, jamais sur le test.
+part_des_caches_a_montrer = 0.90
+seuil_a_verifier = 0.72  # calculé par src/confiance.py
+confiance_haute = 0.80  # limites des niveaux affichés, fixées avant de mesurer leur exactitude
+confiance_moyenne = 0.50
+minutes_en_memoire = 30  # la liste est refaite au plus une fois par demi-heure
+jours_visibles = 30  # matins que l'on peut revoir
+
+[erreurs]  # à lire après le test ; fixé avant de lire la première
+nombre = 30  # tirées au sort parmi les annonces où au moins un des trois modèles se trompe
+graine = 2026  # rend le tirage toujours identique
+
+[controle]  # bloque une modification qui rend le tri moins bon ; règles écrites avant les mesures de src/eprouver_controle.py
+# Le tri répond aux 150 annonces du petit lot, puis deux nombres sont comparés à leur limite. Chaque limite est la plus
+# sévère qui laisse passer cette part des modèles aussi bons : même réglage, appris sur neuf annonces sur dix tirées au sort.
+part_des_modeles_aussi_bons_a_laisser_passer = 0.95
+f1_minimum = 0.746  # ces limites sont calculées par src/eprouver_controle.py ; le modèle actuel a 0,760
+marches_perdus_maximum = 1  # marchés informatiques rangés hors sujet sans être montrés « à vérifier »
+passent_l_entree = 130  # annonces du petit lot qui passent l'entrée : ce nombre ne doit pas changer
+
+[suivi]  # chaque semaine ; règles écrites avant de regarder les mois de contrôle
+reference = [2024-01-01, 2026-06-29]  # 130 semaines, du lundi au dimanche
+controle = [2026-06-29, 2026-11-30]  # 22 semaines, jamais regardées pour choisir les règles
+semaines = 4  # une seule semaine compte trop peu d'annonces : 74 en général
+ecarts_types = 3  # une part est anormale si elle s'écarte de la référence de plus de 3 fois ce que le hasard explique
+avis_minimum = 200  # par semaine ; la plus calme de la référence en compte 428

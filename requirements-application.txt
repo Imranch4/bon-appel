@@ -1,0 +1,6 @@
+# Ce dont l'application en ligne a besoin, et rien de plus.
+fastapi==0.170.8
+scikit-learn==1.10.0
+streamlit==1.69.0
+tzdata==2026.6
+uvicorn==0.58.0

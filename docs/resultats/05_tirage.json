@@ -1,0 +1,50 @@
+{
+  "petit_lot": {
+    "tire_le": "2026-12-30",
+    "graine": 2026,
+    "avis_de_la_periode": 41701,
+    "marches_apparus_dans_la_periode": 36617,
+    "dans_l_entree": 1431,
+    "hors_entree": 35186,
+    "annonces_tirees": {
+      "proches_data_ia": 25,
+      "proches_cybersecurite": 20,
+      "autres_de_l_entree": 85,
+      "hors_entree": 20
+    },
+    "total": 150,
+    "empreinte": "35b12b256967c94837491215667dc1dabfd2dc10d0fdf5109f9d2c1ee3a5b46c"
+  },
+  "test": {
+    "tire_le": "2026-12-30",
+    "graine": 2026,
+    "avis_de_la_periode": 33888,
+    "marches_apparus_dans_la_periode": 29142,
+    "dans_l_entree": 1090,
+    "hors_entree": 28052,
+    "annonces_tirees": {
+      "proches_data_ia": 55,
+      "proches_cybersecurite": 50,
+      "autres_de_l_entree": 135,
+      "hors_entree": 60
+    },
+    "total": 300,
+    "empreinte": "08178278f306a1d2095934ddac27b9c5594a591317511535b1db9edc99879d79"
+  },
+  "entrainement": {
+    "tire_le": "2026-12-31",
+    "graine": 2026,
+    "avis_de_la_periode": 189463,
+    "marches_apparus_dans_la_periode": 169964,
+    "dans_l_entree": 6502,
+    "hors_entree": 163462,
+    "annonces_tirees": {
+      "proches_data_ia": 350,
+      "proches_cybersecurite": 300,
+      "autres_de_l_entree": 1450,
+      "hors_entree": 400
+    },
+    "total": 2500,
+    "empreinte": "0148cc5c5490485ae7851a0faba18b1b0ebc580900bfb86e3f0252ef91b57644"
+  }
+}

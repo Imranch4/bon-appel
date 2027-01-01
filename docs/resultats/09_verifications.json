@@ -1,0 +1,206 @@
+{
+  "jury_unanime": {
+    "annonces": 280,
+    "f1_moyen": {
+      "regle_premiere": 0.676,
+      "regle_corrigee": 0.687,
+      "tfidf": 0.73,
+      "petit_modele": 0.729,
+      "grand_modele": 0.851
+    },
+    "ecarts": [
+      {
+        "a": "petit_modele",
+        "b": "tfidf",
+        "ecart": -0.001,
+        "fourchette": [
+          -0.058,
+          0.055
+        ],
+        "verdict": "A est à peu près aussi bonne"
+      },
+      {
+        "a": "petit_modele",
+        "b": "grand_modele",
+        "ecart": -0.122,
+        "fourchette": [
+          -0.183,
+          -0.061
+        ],
+        "verdict": "A est moins bonne"
+      },
+      {
+        "a": "tfidf",
+        "b": "grand_modele",
+        "ecart": -0.121,
+        "fourchette": [
+          -0.19,
+          -0.057
+        ],
+        "verdict": "A est moins bonne"
+      },
+      {
+        "a": "petit_modele",
+        "b": "regle_corrigee",
+        "ecart": 0.043,
+        "fourchette": [
+          -0.036,
+          0.117
+        ],
+        "verdict": "A est à peu près aussi bonne"
+      },
+      {
+        "a": "tfidf",
+        "b": "regle_corrigee",
+        "ecart": 0.044,
+        "fourchette": [
+          -0.042,
+          0.129
+        ],
+        "verdict": "A est à peu près aussi bonne"
+      }
+    ]
+  },
+  "liste_du_matin": {
+    "marches_informatiques": 195,
+    "filtre_officiel": {
+      "marches_manques": 23,
+      "annonces_inutiles": 31
+    },
+    "regle_premiere": {
+      "marches_manques": 36,
+      "annonces_inutiles": 7,
+      "ecarts_avec_le_filtre": {
+        "trouvees": {
+          "ecart": -0.108,
+          "fourchette": [
+            -0.196,
+            -0.017
+          ]
+        },
+        "precision": {
+          "ecart": 0.146,
+          "fourchette": [
+            0.08,
+            0.219
+          ]
+        }
+      }
+    },
+    "regle_corrigee": {
+      "marches_manques": 32,
+      "annonces_inutiles": 10,
+      "ecarts_avec_le_filtre": {
+        "trouvees": {
+          "ecart": -0.08,
+          "fourchette": [
+            -0.171,
+            0.01
+          ]
+        },
+        "precision": {
+          "ecart": 0.128,
+          "fourchette": [
+            0.064,
+            0.202
+          ]
+        }
+      }
+    },
+    "tfidf": {
+      "marches_manques": 6,
+      "annonces_inutiles": 21,
+      "ecarts_avec_le_filtre": {
+        "trouvees": {
+          "ecart": 0.059,
+          "fourchette": [
+            -0.006,
+            0.127
+          ]
+        },
+        "precision": {
+          "ecart": 0.082,
+          "fourchette": [
+            0.019,
+            0.146
+          ]
+        }
+      }
+    },
+    "petit_modele": {
+      "marches_manques": 4,
+      "annonces_inutiles": 22,
+      "ecarts_avec_le_filtre": {
+        "trouvees": {
+          "ecart": 0.077,
+          "fourchette": [
+            0.019,
+            0.141
+          ]
+        },
+        "precision": {
+          "ecart": 0.077,
+          "fourchette": [
+            0.02,
+            0.136
+          ]
+        }
+      }
+    },
+    "grand_modele": {
+      "marches_manques": 0,
+      "annonces_inutiles": 11,
+      "ecarts_avec_le_filtre": {
+        "trouvees": {
+          "ecart": 0.113,
+          "fourchette": [
+            0.063,
+            0.171
+          ]
+        },
+        "precision": {
+          "ecart": 0.148,
+          "fourchette": [
+            0.085,
+            0.216
+          ]
+        }
+      }
+    }
+  },
+  "erreurs": {
+    "au_moins_un_modele_faux": 99,
+    "les_trois_faux": 27,
+    "consequences": {
+      "regle_premiere": {
+        "Bonne réponse": 212,
+        "Mauvaise catégorie": 43,
+        "Marché manqué": 36,
+        "Annonce inutile": 9
+      },
+      "regle_corrigee": {
+        "Bonne réponse": 217,
+        "Mauvaise catégorie": 40,
+        "Marché manqué": 32,
+        "Annonce inutile": 11
+      },
+      "tfidf": {
+        "Bonne réponse": 230,
+        "Annonce inutile": 25,
+        "Mauvaise catégorie": 39,
+        "Marché manqué": 6
+      },
+      "petit_modele": {
+        "Bonne réponse": 226,
+        "Annonce inutile": 31,
+        "Mauvaise catégorie": 39,
+        "Marché manqué": 4
+      },
+      "grand_modele": {
+        "Bonne réponse": 257,
+        "Mauvaise catégorie": 30,
+        "Annonce inutile": 13
+      }
+    }
+  }
+}

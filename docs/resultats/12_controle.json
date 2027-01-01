@@ -1,0 +1,134 @@
+{
+  "actuel": {
+    "f1_moyen": 0.76,
+    "marches_perdus": 1,
+    "passent_l_entree": 130
+  },
+  "limites": {
+    "f1_minimum": 0.746,
+    "marches_perdus_maximum": 1,
+    "passent_l_entree": 130
+  },
+  "essais": {
+    "Modèles aussi bons, 9 annonces sur 10": {
+      "essais": 20,
+      "bloques": 1,
+      "f1_moyen": [
+        0.745,
+        0.797
+      ],
+      "marches_perdus": [
+        0,
+        1
+      ]
+    },
+    "Appris sur la moitié des annonces": {
+      "essais": 5,
+      "bloques": 0,
+      "f1_moyen": [
+        0.756,
+        0.779
+      ],
+      "marches_perdus": [
+        0,
+        1
+      ]
+    },
+    "Appris sur un quart des annonces": {
+      "essais": 5,
+      "bloques": 4,
+      "f1_moyen": [
+        0.714,
+        0.747
+      ],
+      "marches_perdus": [
+        0,
+        0
+      ]
+    },
+    "Appris sur une annonce sur dix": {
+      "essais": 5,
+      "bloques": 5,
+      "f1_moyen": [
+        0.63,
+        0.703
+      ],
+      "marches_perdus": [
+        0,
+        0
+      ]
+    },
+    "Une étiquette sur cinq tirée au hasard": {
+      "essais": 5,
+      "bloques": 5,
+      "f1_moyen": [
+        0.585,
+        0.689
+      ],
+      "marches_perdus": [
+        0,
+        0
+      ]
+    },
+    "Deux étiquettes sur cinq tirées au hasard": {
+      "essais": 5,
+      "bloques": 5,
+      "f1_moyen": [
+        0.532,
+        0.572
+      ],
+      "marches_perdus": [
+        0,
+        0
+      ]
+    },
+    "Descriptions oubliées": {
+      "essais": 1,
+      "bloques": 1,
+      "f1_moyen": [
+        0.746,
+        0.746
+      ],
+      "marches_perdus": [
+        2,
+        2
+      ]
+    },
+    "Titres oubliés": {
+      "essais": 1,
+      "bloques": 0,
+      "f1_moyen": [
+        0.748,
+        0.748
+      ],
+      "marches_perdus": [
+        0,
+        0
+      ]
+    },
+    "Accents et majuscules laissés": {
+      "essais": 1,
+      "bloques": 1,
+      "f1_moyen": [
+        0.715,
+        0.715
+      ],
+      "marches_perdus": [
+        1,
+        1
+      ]
+    },
+    "Catégories décalées d'une case": {
+      "essais": 1,
+      "bloques": 1,
+      "f1_moyen": [
+        0.041,
+        0.041
+      ],
+      "marches_perdus": [
+        11,
+        11
+      ]
+    }
+  }
+}

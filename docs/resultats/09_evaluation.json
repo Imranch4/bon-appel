@@ -1,0 +1,580 @@
+{
+  "evalue_le": "2027-01-01",
+  "lot": "test",
+  "grand_modele_sur": [
+    "Tesla T4",
+    "ollama version is 0.40.26"
+  ],
+  "grand_modele_petit_lot_relu": {
+    "annonces": 150,
+    "meme_reponse_qu_avant": 150
+  },
+  "annonces": 300,
+  "par_categorie": {
+    "data_ia": 15,
+    "logiciel": 95,
+    "infrastructure": 42,
+    "cybersecurite": 21,
+    "conseil": 22,
+    "hors_sujet": 105
+  },
+  "trop_rares_pour_juger": [],
+  "methodes": {
+    "regle_premiere": {
+      "f1_moyen": 0.66,
+      "fourchette_f1": [
+        0.589,
+        0.718
+      ],
+      "f1_par_categorie": {
+        "data_ia": 0.588,
+        "logiciel": 0.617,
+        "infrastructure": 0.756,
+        "cybersecurite": 0.78,
+        "conseil": 0.409,
+        "hors_sujet": 0.81
+      },
+      "rappel_data_ia": 0.667,
+      "precision_de_la_liste": 0.946,
+      "informatiques_trouvees": 0.815,
+      "fourchette_rappel_data_ia": [
+        0.4,
+        0.909
+      ],
+      "liste_du_matin": {
+        "precision": 0.934,
+        "trouvees": 0.779
+      },
+      "objectifs_atteints": {
+        "f1_moyen": false,
+        "rappel_data_ia": false,
+        "precision_de_la_liste": true
+      },
+      "erreurs": 88,
+      "confusions": [
+        [
+          10,
+          1,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          7,
+          50,
+          5,
+          1,
+          7,
+          25
+        ],
+        [
+          1,
+          3,
+          31,
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          2,
+          2,
+          16,
+          1,
+          0
+        ],
+        [
+          1,
+          5,
+          1,
+          3,
+          9,
+          3
+        ],
+        [
+          0,
+          6,
+          1,
+          0,
+          2,
+          96
+        ]
+      ],
+      "temps": {
+        "coeur_rapide": {
+          "annonces": 300,
+          "moyenne": 0.000252,
+          "mediane": 0.0002,
+          "95_sur_100_sous": 0.0007
+        },
+        "coeur_lent": {
+          "annonces": 60,
+          "moyenne": 0.000499,
+          "mediane": 0.0003,
+          "95_sur_100_sous": 0.0015
+        },
+        "dollars_pour_1000": {
+          "coeur_rapide": 7.56e-06,
+          "coeur_lent": 1.5e-05
+        }
+      }
+    },
+    "regle_corrigee": {
+      "f1_moyen": 0.668,
+      "fourchette_f1": [
+        0.593,
+        0.727
+      ],
+      "f1_par_categorie": {
+        "data_ia": 0.588,
+        "logiciel": 0.671,
+        "infrastructure": 0.736,
+        "cybersecurite": 0.8,
+        "conseil": 0.4,
+        "hors_sujet": 0.814
+      },
+      "rappel_data_ia": 0.667,
+      "precision_de_la_liste": 0.937,
+      "informatiques_trouvees": 0.836,
+      "fourchette_rappel_data_ia": [
+        0.4,
+        0.909
+      ],
+      "liste_du_matin": {
+        "precision": 0.916,
+        "trouvees": 0.807
+      },
+      "objectifs_atteints": {
+        "f1_moyen": false,
+        "rappel_data_ia": false,
+        "precision_de_la_liste": true
+      },
+      "erreurs": 83,
+      "confusions": [
+        [
+          10,
+          1,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          7,
+          58,
+          7,
+          1,
+          1,
+          21
+        ],
+        [
+          1,
+          3,
+          32,
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          2,
+          16,
+          1,
+          0
+        ],
+        [
+          1,
+          7,
+          1,
+          2,
+          7,
+          4
+        ],
+        [
+          0,
+          7,
+          3,
+          0,
+          1,
+          94
+        ]
+      ],
+      "temps": {
+        "coeur_rapide": {
+          "annonces": 300,
+          "moyenne": 0.00023,
+          "mediane": 0.0002,
+          "95_sur_100_sous": 0.0006
+        },
+        "coeur_lent": {
+          "annonces": 60,
+          "moyenne": 0.000588,
+          "mediane": 0.0003,
+          "95_sur_100_sous": 0.0013
+        },
+        "dollars_pour_1000": {
+          "coeur_rapide": 6.9e-06,
+          "coeur_lent": 1.76e-05
+        }
+      }
+    },
+    "tfidf": {
+      "f1_moyen": 0.706,
+      "fourchette_f1": [
+        0.636,
+        0.761
+      ],
+      "f1_par_categorie": {
+        "data_ia": 0.5,
+        "logiciel": 0.791,
+        "infrastructure": 0.788,
+        "cybersecurite": 0.698,
+        "conseil": 0.622,
+        "hors_sujet": 0.838
+      },
+      "rappel_data_ia": 0.667,
+      "precision_de_la_liste": 0.883,
+      "informatiques_trouvees": 0.969,
+      "fourchette_rappel_data_ia": [
+        0.428,
+        0.909
+      ],
+      "liste_du_matin": {
+        "precision": 0.87,
+        "trouvees": 0.947
+      },
+      "objectifs_atteints": {
+        "f1_moyen": true,
+        "rappel_data_ia": false,
+        "precision_de_la_liste": true
+      },
+      "erreurs": 70,
+      "confusions": [
+        [
+          10,
+          3,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          72,
+          8,
+          3,
+          4,
+          3
+        ],
+        [
+          0,
+          1,
+          39,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          1,
+          15,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          2,
+          2,
+          14,
+          1
+        ],
+        [
+          8,
+          6,
+          6,
+          1,
+          4,
+          80
+        ]
+      ],
+      "temps": {
+        "coeur_rapide": {
+          "annonces": 300,
+          "moyenne": 0.001514,
+          "mediane": 0.0013,
+          "95_sur_100_sous": 0.0029
+        },
+        "coeur_lent": {
+          "annonces": 60,
+          "moyenne": 0.003795,
+          "mediane": 0.0029,
+          "95_sur_100_sous": 0.0075
+        },
+        "dollars_pour_1000": {
+          "coeur_rapide": 4.54e-05,
+          "coeur_lent": 0.000114
+        }
+      }
+    },
+    "petit_modele": {
+      "f1_moyen": 0.694,
+      "fourchette_f1": [
+        0.618,
+        0.754
+      ],
+      "f1_par_categorie": {
+        "data_ia": 0.545,
+        "logiciel": 0.8,
+        "infrastructure": 0.736,
+        "cybersecurite": 0.667,
+        "conseil": 0.605,
+        "hors_sujet": 0.809
+      },
+      "rappel_data_ia": 0.6,
+      "precision_de_la_liste": 0.86,
+      "informatiques_trouvees": 0.979,
+      "fourchette_rappel_data_ia": [
+        0.333,
+        0.857
+      ],
+      "liste_du_matin": {
+        "precision": 0.865,
+        "trouvees": 0.964
+      },
+      "objectifs_atteints": {
+        "f1_moyen": false,
+        "rappel_data_ia": false,
+        "precision_de_la_liste": true
+      },
+      "erreurs": 74,
+      "confusions": [
+        [
+          9,
+          4,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          76,
+          9,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          1,
+          39,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          15,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          3,
+          2,
+          13,
+          0
+        ],
+        [
+          5,
+          11,
+          9,
+          3,
+          3,
+          74
+        ]
+      ],
+      "temps": {
+        "coeur_rapide": {
+          "annonces": 300,
+          "moyenne": 0.211658,
+          "mediane": 0.1573,
+          "95_sur_100_sous": 0.6286
+        },
+        "coeur_lent": {
+          "annonces": 60,
+          "moyenne": 0.79657,
+          "mediane": 0.5656,
+          "95_sur_100_sous": 2.1545
+        },
+        "dollars_pour_1000": {
+          "coeur_rapide": 0.00635,
+          "coeur_lent": 0.0239
+        }
+      }
+    },
+    "grand_modele": {
+      "f1_moyen": 0.811,
+      "fourchette_f1": [
+        0.749,
+        0.858
+      ],
+      "f1_par_categorie": {
+        "data_ia": 0.703,
+        "logiciel": 0.87,
+        "infrastructure": 0.82,
+        "cybersecurite": 0.829,
+        "conseil": 0.708,
+        "hors_sujet": 0.934
+      },
+      "rappel_data_ia": 0.867,
+      "precision_de_la_liste": 0.938,
+      "informatiques_trouvees": 1.0,
+      "fourchette_rappel_data_ia": [
+        0.65,
+        1.0
+      ],
+      "liste_du_matin": {
+        "precision": 0.937,
+        "trouvees": 1.0
+      },
+      "objectifs_atteints": {
+        "f1_moyen": true,
+        "rappel_data_ia": true,
+        "precision_de_la_liste": true
+      },
+      "erreurs": 43,
+      "confusions": [
+        [
+          13,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          5,
+          77,
+          8,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          41,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          17,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          1,
+          17,
+          0
+        ],
+        [
+          4,
+          2,
+          3,
+          0,
+          4,
+          92
+        ]
+      ],
+      "temps": {
+        "carte_graphique": {
+          "annonces": 299,
+          "moyenne": 1.9707,
+          "mediane": 1.87,
+          "95_sur_100_sous": 3.17
+        },
+        "morceaux_lus": 2712,
+        "dollars_pour_1000": {
+          "carte_graphique": 0.238,
+          "api": 0.407
+        }
+      }
+    }
+  },
+  "filtre_officiel": {
+    "precision": 0.789,
+    "trouvees": 0.887
+  },
+  "entree_sans_tri": {
+    "precision": 0.751,
+    "trouvees": 1.0
+  },
+  "ecarts": [
+    {
+      "a": "petit_modele",
+      "b": "tfidf",
+      "ecart": -0.013,
+      "fourchette": [
+        -0.068,
+        0.041
+      ],
+      "verdict": "A est à peu près aussi bonne"
+    },
+    {
+      "a": "petit_modele",
+      "b": "grand_modele",
+      "ecart": -0.117,
+      "fourchette": [
+        -0.18,
+        -0.059
+      ],
+      "verdict": "A est moins bonne"
+    },
+    {
+      "a": "tfidf",
+      "b": "grand_modele",
+      "ecart": -0.105,
+      "fourchette": [
+        -0.171,
+        -0.039
+      ],
+      "verdict": "A est moins bonne"
+    },
+    {
+      "a": "petit_modele",
+      "b": "regle_corrigee",
+      "ecart": 0.026,
+      "fourchette": [
+        -0.048,
+        0.101
+      ],
+      "verdict": "A est à peu près aussi bonne"
+    },
+    {
+      "a": "tfidf",
+      "b": "regle_corrigee",
+      "ecart": 0.038,
+      "fourchette": [
+        -0.035,
+        0.115
+      ],
+      "verdict": "A est à peu près aussi bonne"
+    }
+  ],
+  "methode_designee_par_la_regle": "tfidf"
+}

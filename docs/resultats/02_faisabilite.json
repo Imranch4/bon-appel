@@ -1,0 +1,71 @@
+{
+  "mesure_le": "2026-12-30",
+  "periode": [
+    "2025-12-01",
+    "2026-12-01"
+  ],
+  "toutes_les_annonces": 121902,
+  "tous_les_avis": {
+    "avis": 82216,
+    "corrections_publiees_comme_avis": 7196,
+    "marches_distincts": 73630,
+    "nouveaux_marches_par_jour_de_semaine": 236
+  },
+  "avis_informatiques": {
+    "avis": 2921,
+    "corrections_publiees_comme_avis": 376,
+    "marches_distincts": 2486,
+    "nouveaux_marches_par_jour_de_semaine": 7
+  },
+  "plus_grand_groupe": 40,
+  "rectificatifs_a_part": 5026,
+  "avis_informatiques_par_an": {
+    "2024": 3365,
+    "2025": 3153
+  },
+  "deux_mois_complets": [
+    {
+      "mot_cle": true,
+      "avis": 499,
+      "sans_cpv": 44,
+      "cpv_72_ou_48": 312,
+      "longueur_mediane": 417,
+      "textes_courts": 44
+    },
+    {
+      "mot_cle": false,
+      "avis": 13327,
+      "sans_cpv": 1413,
+      "cpv_72_ou_48": 73,
+      "longueur_mediane": 432,
+      "textes_courts": 1094
+    }
+  ],
+  "lecture_de_titres": {
+    "mot_cle": {
+      "lus": 120,
+      "informatique_oui": 97,
+      "informatique_doute": 18,
+      "informatique_non": 5,
+      "data_ia_oui": 2,
+      "annonces_distinctes": 474
+    },
+    "cpv_seul": {
+      "lus": 69,
+      "informatique_oui": 23,
+      "informatique_doute": 11,
+      "informatique_non": 35,
+      "data_ia_oui": 4,
+      "annonces_distinctes": 69
+    },
+    "ni_l_un_ni_l_autre": {
+      "lus": 200,
+      "informatique_oui": 0,
+      "informatique_doute": 3,
+      "informatique_non": 197,
+      "data_ia_oui": 0,
+      "annonces_distinctes": 12855,
+      "maximum_informatique": 191
+    }
+  }
+}

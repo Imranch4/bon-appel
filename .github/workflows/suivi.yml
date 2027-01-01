@@ -1,0 +1,21 @@
+name: Suivi de la semaine
+on:
+  schedule:
+    - cron: "17 6 * * 1" # chaque lundi matin, sur les quatre dernières semaines complètes
+  workflow_dispatch: # et à la demande, avec un bouton
+permissions:
+  contents: read
+jobs:
+  suivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-application.txt
+      # Une alerte fait échouer ce passage : GitHub envoie alors un e-mail au propriétaire du dépôt.
+      - run: python src/suivi_semaine.py

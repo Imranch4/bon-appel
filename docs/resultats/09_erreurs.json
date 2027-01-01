@@ -1,0 +1,409 @@
+{
+  "annonces": 30,
+  "causes": {
+    "mot_trompeur": 10,
+    "deux_sujets": 11,
+    "texte_pauvre": 7,
+    "etiquette_douteuse": 1,
+    "autre": 1
+  },
+  "erreurs_de_tfidf_et_du_petit_modele": 41,
+  "corrigees_sans_un_mot": 22,
+  "details": [
+    {
+      "idweb": "26-95917",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "logiciel",
+      "attendue": "infrastructure",
+      "mots": [
+        "maintenance",
+        "logiciels",
+        "software"
+      ]
+    },
+    {
+      "idweb": "26-95917",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "logiciel",
+      "attendue": "infrastructure",
+      "mots": [
+        "maintenance",
+        "logiciels"
+      ]
+    },
+    {
+      "idweb": "26-76756",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "logiciel",
+      "attendue": "hors_sujet",
+      "mots": [
+        "supports",
+        "realisation",
+        "graphique",
+        "commande",
+        "services"
+      ]
+    },
+    {
+      "idweb": "26-88821",
+      "methode": "tfidf",
+      "cause": "texte_pauvre",
+      "reponse": "conseil",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-88821",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "conseil",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-77506",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "hors_sujet",
+      "mots": []
+    },
+    {
+      "idweb": "26-77506",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "hors_sujet",
+      "mots": []
+    },
+    {
+      "idweb": "26-104601",
+      "methode": "tfidf",
+      "cause": "texte_pauvre",
+      "reponse": "infrastructure",
+      "attendue": "data_ia",
+      "mots": []
+    },
+    {
+      "idweb": "26-104601",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "logiciel",
+      "attendue": "data_ia",
+      "mots": []
+    },
+    {
+      "idweb": "26-92670",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "infrastructure",
+      "attendue": "hors_sujet",
+      "mots": [
+        "maintenance"
+      ]
+    },
+    {
+      "idweb": "26-92948",
+      "methode": "tfidf",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "conseil",
+      "mots": [
+        "infogérance"
+      ]
+    },
+    {
+      "idweb": "26-92948",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "conseil",
+      "mots": [
+        "infogérance"
+      ]
+    },
+    {
+      "idweb": "26-109653",
+      "methode": "tfidf",
+      "cause": "texte_pauvre",
+      "reponse": "hors_sujet",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-76352",
+      "methode": "tfidf",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-76352",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-78497",
+      "methode": "tfidf",
+      "cause": "texte_pauvre",
+      "reponse": "logiciel",
+      "attendue": "hors_sujet",
+      "mots": []
+    },
+    {
+      "idweb": "26-78497",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "logiciel",
+      "attendue": "hors_sujet",
+      "mots": []
+    },
+    {
+      "idweb": "26-89903",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "logiciel",
+      "mots": [
+        "intelligence",
+        "artificielle"
+      ]
+    },
+    {
+      "idweb": "26-89903",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "logiciel",
+      "mots": [
+        "intelligence",
+        "artificielle",
+        "territoriales"
+      ]
+    },
+    {
+      "idweb": "26-111073",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "conseil",
+      "mots": [
+        "données"
+      ]
+    },
+    {
+      "idweb": "26-111073",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "data_ia",
+      "attendue": "conseil",
+      "mots": [
+        "données"
+      ]
+    },
+    {
+      "idweb": "26-93912",
+      "methode": "tfidf",
+      "cause": "deux_sujets",
+      "reponse": "hors_sujet",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-93912",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "hors_sujet",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-101372",
+      "methode": "tfidf",
+      "cause": "deux_sujets",
+      "reponse": "conseil",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-101372",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "conseil",
+      "attendue": "logiciel",
+      "mots": []
+    },
+    {
+      "idweb": "26-112254",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "cybersecurite",
+      "attendue": "hors_sujet",
+      "mots": [
+        "sécurisation"
+      ]
+    },
+    {
+      "idweb": "26-112254",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "cybersecurite",
+      "attendue": "hors_sujet",
+      "mots": [
+        "détection",
+        "réseaux",
+        "sécurisation"
+      ]
+    },
+    {
+      "idweb": "26-97805",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "infrastructure",
+      "attendue": "hors_sujet",
+      "mots": [
+        "creation",
+        "reseau",
+        "chaleur"
+      ]
+    },
+    {
+      "idweb": "26-75493",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "infrastructure",
+      "attendue": "logiciel",
+      "mots": [
+        "information"
+      ]
+    },
+    {
+      "idweb": "26-89187",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "logiciel",
+      "mots": [
+        "fourniture"
+      ]
+    },
+    {
+      "idweb": "26-110280",
+      "methode": "tfidf",
+      "cause": "mot_trompeur",
+      "reponse": "conseil",
+      "attendue": "hors_sujet",
+      "mots": [
+        "assistance"
+      ]
+    },
+    {
+      "idweb": "26-110280",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "infrastructure",
+      "attendue": "hors_sujet",
+      "mots": [
+        "hotline",
+        "assistance",
+        "automates"
+      ]
+    },
+    {
+      "idweb": "26-75385",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "hors_sujet",
+      "attendue": "infrastructure",
+      "mots": [
+        "prestations",
+        "aviation",
+        "civile"
+      ]
+    },
+    {
+      "idweb": "26-108581",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "cybersecurite",
+      "mots": [
+        "infogérance"
+      ]
+    },
+    {
+      "idweb": "26-93371",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "conseil",
+      "attendue": "cybersecurite",
+      "mots": [
+        "audits",
+        "puis",
+        "audit"
+      ]
+    },
+    {
+      "idweb": "26-105346",
+      "methode": "tfidf",
+      "cause": "deux_sujets",
+      "reponse": "infrastructure",
+      "attendue": "logiciel",
+      "mots": [
+        "prestations",
+        "informatiques",
+        "hébergement",
+        "sécurisé"
+      ]
+    },
+    {
+      "idweb": "26-104875",
+      "methode": "petit_modele",
+      "cause": "autre",
+      "reponse": "logiciel",
+      "attendue": "hors_sujet",
+      "mots": []
+    },
+    {
+      "idweb": "26-99419",
+      "methode": "tfidf",
+      "cause": "texte_pauvre",
+      "reponse": "logiciel",
+      "attendue": "conseil",
+      "mots": []
+    },
+    {
+      "idweb": "26-99419",
+      "methode": "petit_modele",
+      "cause": "texte_pauvre",
+      "reponse": "logiciel",
+      "attendue": "conseil",
+      "mots": []
+    },
+    {
+      "idweb": "26-99283",
+      "methode": "petit_modele",
+      "cause": "mot_trompeur",
+      "reponse": "cybersecurite",
+      "attendue": "hors_sujet",
+      "mots": [
+        "securite"
+      ]
+    },
+    {
+      "idweb": "26-88223",
+      "methode": "petit_modele",
+      "cause": "deux_sujets",
+      "reponse": "cybersecurite",
+      "attendue": "hors_sujet",
+      "mots": []
+    }
+  ]
+}

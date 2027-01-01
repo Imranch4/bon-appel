@@ -1,0 +1,92 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+  # Le tri doit rester aussi bon : docs/12_qualite.md.
+  qualite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-application.txt
+      - run: python src/controle_qualite.py
+
+  infrastructure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: infra
+    steps:
+      - uses: actions/checkout@v7
+      - uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: "1.17.3"
+      - run: terraform init -backend=false -input=false
+      - run: terraform fmt -check
+      - run: terraform validate
+
+  image:
+    needs: [tests, qualite, infrastructure]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write # ranger l'image dans le registre de GitHub
+      id-token: write # prouver à Azure qui demande la mise en ligne, sans mot de passe
+    env:
+      IMAGE: ghcr.io/imranch4/bon-appel:${{ github.sha }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Construire l'image
+        run: docker build --tag "$IMAGE" .
+      - name: Essayer l'image avec les limites de l'hébergeur
+        run: bash infra/essayer_image.sh "$IMAGE"
+
+      # Tout ce qui suit sert à l'hébergement Azure, qui n'existe pas : docs/11_deploiement.md.
+      - name: Ranger l'image dans le registre
+        if: github.ref == 'refs/heads/main' && vars.RANGER_L_IMAGE == 'oui'
+        env:
+          JETON: ${{ github.token }} # créé par GitHub pour ce passage seulement
+        run: |
+          echo "$JETON" | docker login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          docker tag "$IMAGE" ghcr.io/imranch4/bon-appel:main
+          docker push "$IMAGE"
+          docker push ghcr.io/imranch4/bon-appel:main
+
+      - uses: azure/login@v3
+        if: github.ref == 'refs/heads/main' && vars.AZURE_CLIENT_ID != ''
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Mettre en ligne, puis vérifier que la page répond
+        if: github.ref == 'refs/heads/main' && vars.AZURE_CLIENT_ID != ''
+        run: |
+          for conteneur in service page; do
+            az containerapp update --name bon-appel --resource-group bon-appel --container-name "$conteneur" --image "$IMAGE" --output none
+          done
+          adresse=$(az containerapp show --name bon-appel --resource-group bon-appel --query properties.configuration.ingress.fqdn --output tsv)
+          curl --fail --silent --show-error --retry 10 --retry-all-errors --max-time 120 "https://$adresse/_stcore/health"

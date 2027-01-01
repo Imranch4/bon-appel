@@ -1,0 +1,50 @@
+{
+  "annonces": 150,
+  "etiquetees_par": "modele",
+  "repetitions": 3,
+  "toujours_hors_sujet": 0.082,
+  "tfidf": {
+    "f1_moyen": 0.593,
+    "fourchette_f1": [
+      0.508,
+      0.656
+    ],
+    "f1_par_categorie": {
+      "data_ia": 0.447,
+      "logiciel": 0.68,
+      "infrastructure": 0.582,
+      "cybersecurite": 0.614,
+      "conseil": 0.548,
+      "hors_sujet": 0.685
+    },
+    "rappel_data_ia": 0.472,
+    "precision_de_la_liste": 0.841,
+    "informatiques_trouvees": 0.871,
+    "matinee": {
+      "precision_sans_tri": 0.712,
+      "precision_de_la_liste": 0.804,
+      "informatiques_trouvees": 0.842
+    }
+  },
+  "f1_de_chaque_repetition": [
+    0.579,
+    0.607,
+    0.593
+  ],
+  "reglage_retenu": "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 0.1",
+  "reglages_choisis_pendant_la_validation": {
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 10": 5,
+    "mots et paires de mots, titre compté 3 fois, alpha = 10": 2,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 1": 2,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 0.1": 2,
+    "mots et paires de mots, titre compté 3 fois, alpha = 0.1": 1,
+    "mots, titre compté 3 fois, alpha = 10": 1,
+    "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 0.1": 1,
+    "mots, titre compté 3 fois, alpha = 0.1": 1
+  },
+  "f1_selon_le_nombre_d_annonces": {
+    "40": 0.442,
+    "80": 0.56,
+    "120": 0.626
+  }
+}

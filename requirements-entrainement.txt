@@ -1,0 +1,5 @@
+# Pour entraîner et suivre les essais sur le PC. L'application et les tests n'en ont pas besoin.
+-r requirements.txt
+mlflow==3.19.0
+onnxruntime==1.32.0
+tokenizers==0.23.3

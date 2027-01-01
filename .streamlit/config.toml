@@ -1,0 +1,6 @@
+[browser]
+gatherUsageStats = false  # aucune statistique envoyée à Streamlit
+
+[client]
+toolbarMode = "viewer"  # pas de bouton de mise en ligne
+showErrorDetails = "none"  # une erreur s'affiche dans le terminal, jamais le code sur la page

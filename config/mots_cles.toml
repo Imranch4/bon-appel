@@ -1,0 +1,72 @@
+# La règle simple par mots-clés, écrite à partir du guide d'annotation (docs/guide_annotation.md).
+#
+# Comment elle marche :
+# 1. Le programme prend les catégories dans l'ordre ci-dessous.
+# 2. La première catégorie dont un mot est trouvé dans l'annonce gagne.
+# 3. Si aucun mot n'est trouvé, l'annonce est « hors_sujet ».
+#
+# Écrire un mot :
+# - majuscules et accents ne comptent pas : "Piscine" et "piscine" sont pareils ;
+# - "piscine" trouve seulement le mot « piscine » ;
+# - "piscine*" trouve aussi « piscines » ;
+# - "bassin de natation" trouve ces trois mots à la suite.
+
+# Du plus précis au plus large. Le hors sujet passe en premier : ses mots servent d'exceptions,
+# comme « assurance cyber ». Un pare-feu est du matériel réseau, mais il protège : la
+# cybersécurité passe avant. Un site internet est souvent vendu avec son hébergement : le
+# logiciel passe avant l'infrastructure (règle 3 du guide).
+ordre = ["hors_sujet", "cybersecurite", "conseil", "data_ia", "logiciel", "infrastructure"]
+
+# true : on cherche d'abord dans le titre, puis dans la description si le titre n'a rien donné.
+# Le titre dit en général le travail principal, celui qui compte dans le guide (règle 1).
+titre_d_abord = true
+
+[mots]
+cybersecurite = [
+    "cyber*", "sécurité informatique", "sécurité des systèmes d'information", "sécurité du système d'information",
+    "protection du système d'information", "protection des systèmes d'information", "pare-feu*", "firewall*",
+    "antivirus", "test d'intrusion", "tests d'intrusion", "détection d'intrusion*", "gestion des vulnérabilités",
+    "vulnérabilités informatiques", "audit de sécurité", "audits de sécurité", "SOC", "EDR", "ANSSI",
+    "réponse à incident*",
+]
+hors_sujet = [
+    "vidéoprotection", "vidéosurveillance", "vidéo protection", "vidéo surveillance", "numérisation", "ordinateur*",
+    "postes informatiques", "matériel informatique", "matériels informatiques", "périphérique*", "imprimante*",
+    "copieur*", "photocopieur*", "tablette*", "hébergement d'urgence", "assurance cyber", "terminaux de paiement",
+]
+conseil = [
+    "assistance à maîtrise d'ouvrage", "assistance à la maîtrise d'ouvrage", "AMO", "AMOA",
+    "accompagnement numérique", "accompagnement informatique", "accompagnement au pilotage",
+    "schéma directeur informatique", "schéma directeur des systèmes d'information", "schéma directeur numérique",
+    "gouvernance", "assistance et conseil", "conseil et assistance", "conseil en", "conseil informatique", "DPO",
+    "RGPD", "délégué à la protection des données", "assistance aux utilisateurs", "support aux utilisateurs",
+    "assistance informatique", "audit informatique", "audit d'accessibilité",
+]
+data_ia = [
+    "intelligence artificielle", "IA", "machine learning", "big data", "data science", "datavisualisation",
+    "business intelligence", "décisionnel*", "analyse de données", "analyse des données", "traitement de données",
+    "traitement des données", "exploitation des données", "collecte de données", "collecte des données",
+    "valorisation des données", "valorisation de données", "données d'imagerie", "occupation du sol",
+    "données géographiques", "lidar", "traitement d'images", "tableau de bord", "tableaux de bord",
+]
+logiciel = [
+    "logiciel*", "progiciel*", "applicatif*", "applicative*", "site internet", "sites internet", "site web",
+    "sites web", "refonte du site", "refonte des sites", "extranet", "intranet", "maintenance de l'application",
+    "maintenance des applications", "évolution de l'application", "application informatique",
+    "applications informatiques", "application de gestion", "développement agile", "TMA", "tierce maintenance",
+    "informatisation", "CMS", "services numériques", "plateforme de données", "application mobile",
+    "applications mobiles", "application métier", "applications métiers", "licence*", "CRM", "SIRH", "GMAO", "SIG",
+    "système d'information géographique", "SaaS", "développement informatique", "solution de gestion",
+    "solution informatique", "solution numérique", "outil de gestion", "plateforme numérique", "plateforme en ligne",
+    "portail web", "vote électronique", "entrepôt de données",
+]
+infrastructure = [
+    "hébergement", "cloud public", "cloud privé", "services cloud", "solution cloud", "cloud computing",
+    "virtualisation", "serveur*", "baie de stockage", "baies de stockage", "stockage de données",
+    "réseau informatique", "réseaux informatiques", "équipements réseau*", "wifi", "commutateur*", "routeur*",
+    "accès internet", "accès à internet", "téléphonie", "télécommunication*", "télécom*", "infogérance",
+    "datacenter*", "centre de données", "infrastructure informatique", "infrastructures informatiques",
+    "parc informatique", "systèmes et réseaux", "sauvegarde*", "maintenance informatique",
+    "maintien en condition opérationnelle", "MCO", "exploitation du système d'information", "téléphonique*",
+    "radiocommunication*", "faisceaux hertziens",
+]

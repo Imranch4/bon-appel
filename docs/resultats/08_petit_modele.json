@@ -1,0 +1,174 @@
+{
+  "machine_d_entrainement": "Tesla T4",
+  "essais": {
+    "DistilCamemBERT, vitesse 2e-05": {
+      "f1_moyen": 0.802,
+      "minutes": 2.9,
+      "f1_par_passage": [
+        0.589,
+        0.749,
+        0.778,
+        0.797,
+        0.802
+      ]
+    },
+    "DistilCamemBERT, vitesse 5e-05": {
+      "f1_moyen": 0.811,
+      "minutes": 2.9,
+      "f1_par_passage": [
+        0.716,
+        0.791,
+        0.81,
+        0.81,
+        0.81
+      ]
+    },
+    "CamemBERTv2, vitesse 2e-05": {
+      "f1_moyen": 0.823,
+      "minutes": 5.4,
+      "f1_par_passage": [
+        0.741,
+        0.799,
+        0.815,
+        0.821,
+        0.822
+      ]
+    },
+    "CamemBERTv2, vitesse 5e-05": {
+      "f1_moyen": 0.819,
+      "minutes": 5.5,
+      "f1_par_passage": [
+        0.745,
+        0.796,
+        0.802,
+        0.817,
+        0.819
+      ]
+    },
+    "CamemBERTav2, vitesse 2e-05": {
+      "f1_moyen": 0.798,
+      "minutes": 9.4,
+      "f1_par_passage": [
+        0.323,
+        0.704,
+        0.769,
+        0.794,
+        0.797
+      ]
+    },
+    "CamemBERTav2, vitesse 5e-05": {
+      "f1_moyen": 0.808,
+      "minutes": 9.4,
+      "f1_par_passage": [
+        0.421,
+        0.715,
+        0.79,
+        0.796,
+        0.806
+      ]
+    }
+  },
+  "final": {
+    "modele": "DistilCamemBERT",
+    "vitesse": 5e-05,
+    "annonces": 2500,
+    "secondes_d_apprentissage": 83,
+    "version_gardee": "entier",
+    "reponses_identiques": {
+      "entier": 1.0,
+      "compresse": 0.94
+    },
+    "megaoctets": {
+      "entier": 273,
+      "compresse": 69
+    },
+    "empreinte": "340d2a7059563ca6e7cc9bcd053368ed415bd8dd5db0a78f8348bda39a0127f3"
+  },
+  "validation_croisee": {
+    "f1_moyen": 0.811,
+    "f1_par_categorie": {
+      "data_ia": 0.687,
+      "logiciel": 0.887,
+      "infrastructure": 0.844,
+      "cybersecurite": 0.842,
+      "conseil": 0.726,
+      "hors_sujet": 0.877
+    },
+    "contre_tfidf": {
+      "ecart": 0.036,
+      "fourchette": [
+        0.016,
+        0.056
+      ],
+      "verdict": "A est meilleure"
+    }
+  },
+  "petit_lot": {
+    "f1_moyen": 0.822,
+    "fourchette_f1": [
+      0.745,
+      0.889
+    ],
+    "f1_par_categorie": {
+      "data_ia": 0.815,
+      "logiciel": 0.892,
+      "infrastructure": 0.87,
+      "cybersecurite": 0.842,
+      "conseil": 0.667,
+      "hors_sujet": 0.848
+    },
+    "rappel_data_ia": 0.917,
+    "precision_de_la_liste": 0.907,
+    "informatiques_trouvees": 0.96,
+    "matinee": {
+      "precision_sans_tri": 0.712,
+      "precision_de_la_liste": 0.904,
+      "informatiques_trouvees": 0.936
+    },
+    "contre_tfidf": {
+      "ecart": 0.062,
+      "fourchette": [
+        -0.005,
+        0.132
+      ],
+      "verdict": "A est à peu près aussi bonne"
+    },
+    "contre_grand_modele": {
+      "ecart": -0.041,
+      "fourchette": [
+        -0.107,
+        0.021
+      ],
+      "verdict": "pas de conclusion"
+    }
+  },
+  "sur_le_pc": {
+    "reponses_identiques_a_colab": 1.0,
+    "secondes_par_annonce_avec_un_coeur": {
+      "petit_modele": {
+        "coeur_rapide": {
+          "annonces": 150,
+          "mediane": 0.1576,
+          "95_sur_100_sous": 0.6276
+        },
+        "coeur_lent": {
+          "annonces": 30,
+          "mediane": 0.4743,
+          "95_sur_100_sous": 1.2881
+        }
+      },
+      "tfidf": {
+        "coeur_rapide": {
+          "annonces": 150,
+          "mediane": 0.0012,
+          "95_sur_100_sous": 0.003
+        },
+        "coeur_lent": {
+          "annonces": 30,
+          "mediane": 0.0028,
+          "95_sur_100_sous": 0.0046
+        }
+      }
+    }
+  }
+}

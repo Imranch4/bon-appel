@@ -1,0 +1,34 @@
+{
+  "nouveaux_marches_avec_mot_cle_pendant_le_test": 963,
+  "composition_supposee": {
+    "data_ia": 27,
+    "logiciel": 85,
+    "infrastructure": 65,
+    "cybersecurite": 22,
+    "conseil": 20,
+    "hors_sujet": 81
+  },
+  "precision_attendue": [
+    {
+      "justesse": 0.7,
+      "f1_moyen": 0.661,
+      "marge_f1": 0.055,
+      "marge_ecart_deux_modeles": 0.058,
+      "marge_rappel_data_ia": 0.177
+    },
+    {
+      "justesse": 0.8,
+      "f1_moyen": 0.767,
+      "marge_f1": 0.052,
+      "marge_ecart_deux_modeles": 0.052,
+      "marge_rappel_data_ia": 0.154
+    },
+    {
+      "justesse": 0.9,
+      "f1_moyen": 0.88,
+      "marge_f1": 0.041,
+      "marge_ecart_deux_modeles": 0.042,
+      "marge_rappel_data_ia": 0.105
+    }
+  ]
+}

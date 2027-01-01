@@ -1,0 +1,5 @@
+# Pour travailler sur le PC et lancer les tests.
+-r requirements-application.txt
+duckdb==2.0.1
+httpx2==2.18.4
+pytest==9.2.0

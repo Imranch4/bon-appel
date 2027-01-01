@@ -1,0 +1,66 @@
+{
+  "reference": {
+    "entree": 0.0399,
+    "data_ia": 0.0382,
+    "logiciel": 0.4063,
+    "infrastructure": 0.2064,
+    "cybersecurite": 0.0288,
+    "conseil": 0.1149,
+    "hors_sujet": 0.2055,
+    "confiance_basse": 0.1427,
+    "sans_description": 0.006,
+    "sans_cpv": 0.0802
+  },
+  "semaines_de_reference": 130,
+  "avis": 230721,
+  "passent_l_entree": 9212,
+  "rejoue_sur_la_reference": {
+    "lundis": 127,
+    "avec_alerte": 6,
+    "parts_en_alerte": {
+      "Conseil et assistance": 3,
+      "Sans description": 2,
+      "Sans code CPV": 2,
+      "Cybersécurité": 1
+    }
+  },
+  "rejoue_sur_le_controle": {
+    "aucune": {
+      "lundis": 19,
+      "avec_alerte": 2,
+      "parts_en_alerte": {
+        "Conseil et assistance": 1,
+        "Infrastructure et cloud": 1
+      }
+    },
+    "descriptions vides": {
+      "lundis": 19,
+      "avec_alerte": 19,
+      "parts_en_alerte": {
+        "Sans description": 19,
+        "Hors sujet": 1
+      }
+    },
+    "mots-clés officiels renommés": {
+      "lundis": 19,
+      "avec_alerte": 19,
+      "parts_en_alerte": {
+        "Avis qui passent l'entrée": 19,
+        "Sans code CPV": 18,
+        "Hors sujet": 17,
+        "Développement logiciel": 11
+      }
+    },
+    "codes CPV illisibles": {
+      "lundis": 19,
+      "avec_alerte": 19,
+      "parts_en_alerte": {
+        "Sans code CPV": 19,
+        "Avis qui passent l'entrée": 3,
+        "Conseil et assistance": 1,
+        "Infrastructure et cloud": 1,
+        "Hors sujet": 1
+      }
+    }
+  }
+}

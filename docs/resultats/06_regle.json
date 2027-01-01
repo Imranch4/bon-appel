@@ -1,0 +1,56 @@
+{
+  "premiere": {
+    "mots_cles": 122,
+    "f1_moyen": 0.642,
+    "fourchette_f1": [
+      0.547,
+      0.719
+    ],
+    "f1_par_categorie": {
+      "data_ia": 0.552,
+      "logiciel": 0.609,
+      "infrastructure": 0.65,
+      "cybersecurite": 0.762,
+      "conseil": 0.588,
+      "hors_sujet": 0.692
+    },
+    "rappel_data_ia": 0.667,
+    "precision_de_la_liste": 0.87,
+    "informatiques_trouvees": 0.792,
+    "matinee": {
+      "precision_sans_tri": 0.712,
+      "precision_de_la_liste": 0.878,
+      "informatiques_trouvees": 0.709
+    },
+    "ecart_avec_tfidf": [
+      0.049,
+      -0.04,
+      0.141
+    ],
+    "verdict": "A est à peu près aussi bonne"
+  },
+  "corrigee": {
+    "mots_cles": 167,
+    "f1_moyen": 0.785,
+    "fourchette_f1": [
+      0.697,
+      0.857
+    ],
+    "f1_par_categorie": {
+      "data_ia": 0.714,
+      "logiciel": 0.815,
+      "infrastructure": 0.744,
+      "cybersecurite": 0.857,
+      "conseil": 0.7,
+      "hors_sujet": 0.879
+    },
+    "rappel_data_ia": 0.833,
+    "precision_de_la_liste": 0.978,
+    "informatiques_trouvees": 0.891,
+    "matinee": {
+      "precision_sans_tri": 0.712,
+      "precision_de_la_liste": 0.981,
+      "informatiques_trouvees": 0.899
+    }
+  }
+}

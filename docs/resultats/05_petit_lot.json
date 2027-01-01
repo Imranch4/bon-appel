@@ -1,0 +1,43 @@
+{
+  "etiquete_par": "modele",
+  "annonces": 150,
+  "hesitations": 28,
+  "par_categorie_et_origine": {
+    "data_ia": {
+      "proches_data_ia": 10,
+      "proches_cybersecurite": 0,
+      "autres_de_l_entree": 2,
+      "hors_entree": 0
+    },
+    "logiciel": {
+      "proches_data_ia": 4,
+      "proches_cybersecurite": 2,
+      "autres_de_l_entree": 38,
+      "hors_entree": 0
+    },
+    "infrastructure": {
+      "proches_data_ia": 2,
+      "proches_cybersecurite": 7,
+      "autres_de_l_entree": 14,
+      "hors_entree": 0
+    },
+    "cybersecurite": {
+      "proches_data_ia": 0,
+      "proches_cybersecurite": 7,
+      "autres_de_l_entree": 2,
+      "hors_entree": 0
+    },
+    "conseil": {
+      "proches_data_ia": 7,
+      "proches_cybersecurite": 2,
+      "autres_de_l_entree": 4,
+      "hors_entree": 0
+    },
+    "hors_sujet": {
+      "proches_data_ia": 2,
+      "proches_cybersecurite": 2,
+      "autres_de_l_entree": 25,
+      "hors_entree": 20
+    }
+  }
+}

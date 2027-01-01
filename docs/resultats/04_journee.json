@@ -1,0 +1,64 @@
+{
+  "mesure_le": "2026-12-30",
+  "matins_essayes": [
+    {
+      "matin": "2025-12-09",
+      "avis": 397,
+      "gardes": 16,
+      "secondes": 2.9
+    },
+    {
+      "matin": "2026-02-10",
+      "avis": 386,
+      "gardes": 16,
+      "secondes": 2.6
+    },
+    {
+      "matin": "2026-04-14",
+      "avis": 420,
+      "gardes": 10,
+      "secondes": 3.6
+    },
+    {
+      "matin": "2026-06-09",
+      "avis": 428,
+      "gardes": 15,
+      "secondes": 3.5
+    },
+    {
+      "matin": "2026-08-11",
+      "avis": 185,
+      "gardes": 4,
+      "secondes": 4.6
+    },
+    {
+      "matin": "2026-10-13",
+      "avis": 448,
+      "gardes": 24,
+      "secondes": 5.1
+    },
+    {
+      "matin": "2026-06-26",
+      "avis": 795,
+      "gardes": 25,
+      "secondes": 6.4
+    }
+  ],
+  "secondes_mediane": 3.6,
+  "secondes_maximum": 6.4,
+  "gardes_mediane": 16,
+  "gardes_maximum": 25,
+  "arrivee": {
+    "du": "2026-12-01",
+    "au": "2026-12-28",
+    "jours_de_semaine": 20,
+    "avis": 4469,
+    "pourcentage_en_ligne": {
+      "8 h": 48,
+      "9 h": 53,
+      "12 h": 68,
+      "18 h": 98
+    },
+    "enregistres_le_jour_meme": 100
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "modele": "Mistral Small 3.2",
+  "machine": "Tesla T4",
+  "petit_lot": {
+    "annonces": 150,
+    "meme_reponse": 131,
+    "kappa": 0.839,
+    "fourchette_kappa": [
+      0.763,
+      0.904
+    ],
+    "confusions": {
+      "conseil et hors_sujet": 4,
+      "conseil et logiciel": 3,
+      "data_ia et logiciel": 2,
+      "infrastructure et logiciel": 2,
+      "data_ia et hors_sujet": 2,
+      "hors_sujet et infrastructure": 2,
+      "hors_sujet et logiciel": 1,
+      "cybersecurite et hors_sujet": 1,
+      "conseil et infrastructure": 1,
+      "conseil et data_ia": 1
+    }
+  },
+  "entrainement": {
+    "annonces": 2500,
+    "corrigees": 20,
+    "par_categorie_et_origine": {
+      "data_ia": {
+        "proches_data_ia": 83,
+        "proches_cybersecurite": 2,
+        "autres_de_l_entree": 42,
+        "hors_entree": 1
+      },
+      "logiciel": {
+        "proches_data_ia": 133,
+        "proches_cybersecurite": 22,
+        "autres_de_l_entree": 598,
+        "hors_entree": 4
+      },
+      "infrastructure": {
+        "proches_data_ia": 50,
+        "proches_cybersecurite": 121,
+        "autres_de_l_entree": 313,
+        "hors_entree": 3
+      },
+      "cybersecurite": {
+        "proches_data_ia": 8,
+        "proches_cybersecurite": 106,
+        "autres_de_l_entree": 26,
+        "hors_entree": 1
+      },
+      "conseil": {
+        "proches_data_ia": 69,
+        "proches_cybersecurite": 36,
+        "autres_de_l_entree": 164,
+        "hors_entree": 0
+      },
+      "hors_sujet": {
+        "proches_data_ia": 7,
+        "proches_cybersecurite": 13,
+        "autres_de_l_entree": 307,
+        "hors_entree": 391
+      }
+    }
+  },
+  "secondes_par_annonce": 1.51,
+  "minutes_au_total": 81
+}

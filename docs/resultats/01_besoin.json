@@ -1,0 +1,34 @@
+{
+  "mesure_le": "2026-12-30",
+  "periode": [
+    "2025-12-01",
+    "2026-12-01"
+  ],
+  "numeros_distincts": 82216,
+  "tous_les_avis_de_marche": {
+    "annonces": 82216,
+    "mediane_par_jour_de_semaine": 264,
+    "maximum_par_jour": 502,
+    "sans_date_limite": 2917,
+    "date_limite_avant_publication": 191,
+    "delai_median_jours": 32.0,
+    "delai_moitie_centrale_jours": [
+      28.0,
+      38.0
+    ],
+    "part_moins_de_15_jours": 0.042
+  },
+  "descripteur_informatique_provisoire": {
+    "annonces": 2921,
+    "mediane_par_jour_de_semaine": 8,
+    "maximum_par_jour": 22,
+    "sans_date_limite": 191,
+    "date_limite_avant_publication": 6,
+    "delai_median_jours": 32.0,
+    "delai_moitie_centrale_jours": [
+      27.0,
+      38.0
+    ],
+    "part_moins_de_15_jours": 0.061
+  }
+}

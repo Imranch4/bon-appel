@@ -1,0 +1,77 @@
+{
+  "annonces": 2500,
+  "etiquetees_par": "Mistral Small 3.2",
+  "parties": 3,
+  "essais": {
+    "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 0.1": 0.775,
+    "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 0.01": 0.77,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 0.1": 0.769,
+    "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 1": 0.767,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 1": 0.766,
+    "mots, titre compté 3 fois, alpha = 0.1": 0.766,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 0.01": 0.764,
+    "mots, titre compté 1 fois, alpha = 0.1": 0.764,
+    "mots, titre compté 1 fois, alpha = 0.01": 0.763,
+    "mots et paires de mots, titre compté 3 fois, alpha = 0.1": 0.762,
+    "mots et paires de mots, titre compté 3 fois, alpha = 0.01": 0.76,
+    "mots, titre compté 3 fois, alpha = 0.01": 0.76,
+    "mots et paires de mots, titre compté 1 fois, alpha = 1": 0.757,
+    "mots, titre compté 3 fois, alpha = 1": 0.756,
+    "mots et paires de mots, titre compté 1 fois, alpha = 0.1": 0.754,
+    "mots et paires de mots, titre compté 3 fois, alpha = 1": 0.753,
+    "mots, titre compté 1 fois, alpha = 1": 0.752,
+    "mots et paires de mots, titre compté 1 fois, alpha = 0.01": 0.747,
+    "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 10": 0.726,
+    "morceaux de 3 à 5 lettres, titre compté 3 fois, alpha = 10": 0.725,
+    "mots, titre compté 3 fois, alpha = 10": 0.718,
+    "mots, titre compté 1 fois, alpha = 10": 0.715,
+    "mots et paires de mots, titre compté 3 fois, alpha = 10": 0.712,
+    "mots et paires de mots, titre compté 1 fois, alpha = 10": 0.71
+  },
+  "reglage_retenu": "morceaux de 3 à 5 lettres, titre compté 1 fois, alpha = 0.1",
+  "validation_croisee": {
+    "f1_moyen": 0.775,
+    "f1_par_categorie": {
+      "data_ia": 0.661,
+      "logiciel": 0.862,
+      "infrastructure": 0.793,
+      "cybersecurite": 0.79,
+      "conseil": 0.689,
+      "hors_sujet": 0.853
+    }
+  },
+  "regle_par_mots_cles": {
+    "f1_moyen": 0.612,
+    "f1_par_categorie": {
+      "data_ia": 0.447,
+      "logiciel": 0.705,
+      "infrastructure": 0.607,
+      "cybersecurite": 0.707,
+      "conseil": 0.49,
+      "hors_sujet": 0.718
+    }
+  },
+  "petit_lot": {
+    "f1_moyen": 0.76,
+    "fourchette_f1": [
+      0.673,
+      0.831
+    ],
+    "f1_par_categorie": {
+      "data_ia": 0.759,
+      "logiciel": 0.815,
+      "infrastructure": 0.8,
+      "cybersecurite": 0.737,
+      "conseil": 0.647,
+      "hors_sujet": 0.805
+    },
+    "rappel_data_ia": 0.917,
+    "precision_de_la_liste": 0.875,
+    "informatiques_trouvees": 0.97,
+    "matinee": {
+      "precision_sans_tri": 0.712,
+      "precision_de_la_liste": 0.869,
+      "informatiques_trouvees": 0.982
+    }
+  }
+}
