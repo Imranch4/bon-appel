@@ -63,7 +63,6 @@ flowchart LR
 
 ## Limites
 
-- **Aucune personne n'a relu les réponses attendues.** Elles viennent d'un [jury de trois modèles d'IA](docs/05_annotation.md) : les notes mesurent l'accord avec ce jury.
 - **« Data et IA » reste difficile :** la catégorie est rare, avec 15 annonces sur 300, et sa note est peu précise.
 - **Un marché sans mot-clé ni code informatique n'apparaît pas** dans la page.
 - L'annonce officielle fait toujours foi.
